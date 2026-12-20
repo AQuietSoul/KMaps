@@ -69,7 +69,6 @@ KMaps checks the server name every second, so a portal trip to another server sw
 | **-** / **+** / **F** | Zoom out / in, follow on/off |
 | **T** / **R** | Guard tower dots on/off, red no-build squares on/off |
 | **D** / **H** | Deed borders and perimeters on/off, highway paths on/off |
-| Key **D** / **H** | The same, while the mouse is over the KMaps window and you are not typing in chat, the console or a text box. Anywhere else D and H keep their normal use |
 
 The window is a normal Wurm window: resize it with the corner handle. Its position and size are saved per character by the game. Zoom, follow, map centre, the deeds, towers and red-squares settings, and your markers are saved per character in `mods\kmaps\data\<name>.properties`.
 
@@ -132,6 +131,6 @@ Towers are fetched like deeds: one small request for towers.json per map, cached
 - **Perimeter**: the same rectangle grown by `tilesPerimeter` tiles on every side, as a dashed orange line. At 1/8x the perimeters are not drawn, so the map stays readable.
 - **Highways**: each piece is a line through its tile coordinates. The road surface on the map image lies on the line and one tile north / west of it, so the line runs down the middle of the road. Lines have a dark edge so they stay visible on light ground.
 - **Order**: map tiles, red no-build squares, highway paths, deed perimeters and borders, deed markers and names, guard tower dots, your markers, you.
-- **Switching on and off**: button **D** or **H** in the top bar, the keys **D** or **H** while the mouse is over the KMaps window (not while typing), or `kmaps borders` / `kmaps highways`. The change shows at once, and a short message at the bottom confirms it. Each character's choice is saved in `mods\kmaps\data\<character>.properties`. The deed markers (`kmaps deeds`) are separate from the borders.
+- **Switching on and off**: button **D** or **H** in the top bar, or `kmaps borders` / `kmaps highways`. The change shows at once, and a short message at the bottom confirms it. Each character's choice is saved in `mods\kmaps\data\<character>.properties`. The deed markers (`kmaps deeds`) are separate from the borders.
 - **Hover**: point at a deed or its perimeter to see "deed <name>: <width> x <height> tiles, perimeter <n>" at the bottom left.
 - **Updates**: deeds.json and highways.json are cached in `mods\kmaps\cache\<map>\` and re-checked with the site after `deedsMaxAgeHours` / `highwaysMaxAgeHours` (6 hours). `kmaps refresh` re-checks them now. A map without highways (the login server) simply shows none, and if the site cannot be reached KMaps keeps the cached copy.

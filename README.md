@@ -14,7 +14,7 @@ KMaps is a client mod for Sklotopolis players (requires Ago's client mod loader)
 - **Ago's client mod loader**, installed in `...\Wurm Unlimited\WurmLauncher\`.
 - **Internet access** to the Sklotopolis map images (`web.game.sklotopolis.com`), to download the map tiles.
 
-**New in 1.3.0: deed borders, perimeters and highway paths.** Every deed is drawn with its **border** (a solid gold line, the same rectangle as on the Sklotopolis web map; spawn towns in green) and its **perimeter** (a dashed orange line around it). The **highway** network is drawn on top of the map: roads in light lines, bridges in brown, cave tunnels as dashed violet lines and canals in blue. Two new buttons in the top bar switch them on and off: **D** (deed borders and perimeters) and **H** (highway paths). You can also press **D** or **H** while the mouse is over the map window, or type `kmaps borders` / `kmaps highways` in the console. Both are on at the start. Point at a deed to see its name, size and perimeter in the bottom-left corner.
+**New in 1.3.0: deed borders, perimeters and highway paths.** Every deed is drawn with its **border** (a solid gold line, the same rectangle as on the Sklotopolis web map; spawn towns in green) and its **perimeter** (a dashed orange line around it). The **highway** network is drawn on top of the map: roads in light lines, bridges in brown, cave tunnels as dashed violet lines and canals in blue. Two new buttons in the top bar switch them on and off: **D** (deed borders and perimeters) and **H** (highway paths). You can also type `kmaps borders` / `kmaps highways` in the console. Both are on at the start. Point at a deed to see its name, size and perimeter in the bottom-left corner.
 
 **New in 1.2.0: map markers.** Right click the map and choose **Add marker** to put a pink **X** on that tile. Give it a name if you like (**Add marker with a name...**, or right click the X > **Name marker...**). Click the X to remove it (right click > **Undo remove** brings it back). The X grows a little when you zoom in and shrinks a little when you zoom out, so it stays easy to see. Markers stay on their game tile, belong to each character and each map, and are kept when you restart.
 
@@ -55,8 +55,8 @@ Copy the `mods` folder of the zip into `...\Wurm Unlimited\WurmLauncher\` (Ago's
 | `kmaps zoom <n\|in\|out>` | 0.125 0.25 0.5 1 2 4 8 |
 | `kmaps follow` | follow your position on/off |
 | `kmaps deeds` | deed markers on/off |
-| `kmaps borders` | deed borders and perimeters on/off (button **D**, hotkey **D** over the map window) |
-| `kmaps highways` | highway paths on/off (button **H**, hotkey **H** over the map window) |
+| `kmaps borders` | deed borders and perimeters on/off (button **D**) |
+| `kmaps highways` | highway paths on/off (button **H**) |
 | `kmaps towers` | blue guard tower dots on/off (button **T**) |
 | `kmaps zones` | red "no new tower here" squares on/off (button **R**) |
 | `kmaps markers` | list the markers on this map |
